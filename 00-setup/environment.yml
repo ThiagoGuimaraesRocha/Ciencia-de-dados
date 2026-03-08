@@ -1,0 +1,19 @@
+# Ambiente Conda para o curso de Ciência de Dados
+# Uso: abra o Anaconda Prompt e execute:
+#   cd "d:\Ciencia de dados"
+#   conda env create -f 00-setup/environment.yml
+#   conda activate ciencia-dados
+
+name: ciencia-dados
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - jupyter

@@ -1,0 +1,20 @@
+Configuração do ambiente Python (Anaconda)
+=========================================
+
+1. Abra o "Anaconda Prompt" (menu Iniciar → Anaconda3 → Anaconda Prompt).
+
+2. Navegue até a pasta do curso:
+   cd "d:\Ciencia de dados"
+
+3. Crie o ambiente a partir do arquivo environment.yml:
+   conda env create -f 00-setup/environment.yml
+
+4. Ative o ambiente:
+   conda activate ciencia-dados
+
+5. No Cursor: Ctrl+Shift+P → "Python: Select Interpreter" → escolha o
+   Python do ambiente "ciencia-dados" (caminho do Anaconda).
+
+Se o Anaconda ainda não estiver instalado, baixe em:
+https://www.anaconda.com/download
+(ou Miniconda: https://docs.conda.io/en/latest/miniconda.html)
